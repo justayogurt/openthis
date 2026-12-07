@@ -1,1 +1,1 @@
-read stun seed backwards
+read "stun seed" backwards
