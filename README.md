@@ -1,1 +1,1 @@
-read stun seed backwards
+open this
